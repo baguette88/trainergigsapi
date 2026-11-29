@@ -1,12 +1,11 @@
 | Pay | Role | Platform | Field | Posted |
 |---|---|---|---|---|
 | \$200 to \$400/hr | [Distinguished Researcher, Research Program](https://trainergigs.com/job-micro1-e907f607-30db-415a-9d0a-7cb7eac15cdd?src=api) | micro1 | Science & Research | 2026-11-24 |
-| \$150 to \$350/hr | [Executive Presentation Strategy Expert (GTM/Finance/Consulting)](https://trainergigs.com/job-micro1-90902472-c9d4-4726-bb0b-a82135b1e5ba?src=api) | micro1 | Finance | 2026-11-18 |
 | \$100 to \$400/hr | [Principal Research Scientist (Computer Science / Computational Physics)](https://trainergigs.com/job-micro1-10d08059-db58-47b3-8456-be749e353a08?src=api) | micro1 | Science & Research | 2026-11-25 |
 | \$100 to \$400/hr | [Research Scientist - Computer Science & Computational Physics](https://trainergigs.com/job-micro1-19dd49c8-27c4-4fd7-a171-6f7626c17de1?src=api) | micro1 | Science & Research | 2026-11-25 |
 | \$210/hr | [Dermatologists: Paid Clinical Image Annotation Study](https://trainergigs.com/job-terac-a91839bd-5ad5-4f49-bb63-d5e0affbb85e?src=api) | Terac | Medicine | 2026-11-17 |
-| \$150 to \$250/hr | [Federal Civil Litigation Attorney](https://trainergigs.com/job-micro1-77d41530-6c46-4946-bdfc-c08bc4fce87a?src=api) | micro1 | Law | 2026-10-30 |
 | \$150 to \$220/hr | [Fractional CTO / Technical Advisor (AI & API Architecture)](https://trainergigs.com/job-braintrust-18187?src=api) | Braintrust | Other | 2026-11-19 |
+| \$110 to \$240/hr | [Executive Presentation Strategy Expert (Business & Technical)](https://trainergigs.com/job-micro1-90902472-c9d4-4726-bb0b-a82135b1e5ba?src=api) | micro1 | Business & Operations | 2026-11-18 |
 | \$150 to \$180/hr | [Hematologist](https://trainergigs.com/job-micro1-4bf88f49-2a1f-453f-91e5-c38dddf4afaf?src=api) | micro1 | Medicine | 2026-11-10 |
 | \$150 to \$180/hr | [Hematology Physician](https://trainergigs.com/job-micro1-b72e8b41-eadc-4b75-ba24-60fb852792c1?src=api) | micro1 | Medicine | 2026-11-13 |
 | \$150 to \$180/hr | [Hematology/Oncology Physician](https://trainergigs.com/job-micro1-172b81f5-b398-4f2a-8949-15b2dae8bd5c?src=api) | micro1 | Medicine | 2026-11-10 |
@@ -35,10 +34,14 @@
 | \$126/hr | [Crash Simulation Engineers: Vehicle Crash Simulation Workflows](https://trainergigs.com/job-terac-c51173b9-76bb-4726-ae1e-4ba736aaf7cb?src=api) | Terac | Software Engineering | 2026-10-31 |
 | \$110 to \$140/hr | [Content Marketing Manager (US-Remote)](https://trainergigs.com/job-braintrust-17929?src=api) | Braintrust | Business & Operations | 2026-11-20 |
 | \$100 to \$150/hr | [Senior AI Consultant \| Braintrust AI Experts Network (Remote)](https://trainergigs.com/job-braintrust-18128?src=api) | Braintrust | Business & Operations | 2026-11-12 |
-| \$80 to \$170/hr | [Civilian Intelligence Agency Expert – U.S. & Allied Government](https://trainergigs.com/job-micro1-4700a242-8b55-4ffd-afd2-17172f16dac1?src=api) | micro1 | Other | 2026-10-30 |
+| \$100 to \$150/hr | [Dermatologist](https://trainergigs.com/job-micro1-226c173d-5c47-48ae-9fe2-5c5d65261f95?src=api) | micro1 | Medicine | 2026-11-29 |
+| \$100 to \$150/hr | [Endocrinologist](https://trainergigs.com/job-micro1-63c33e4c-7dac-4da6-a3a8-91e0e09ea5ab?src=api) | micro1 | Medicine | 2026-11-29 |
 | \$80 to \$170/hr | [International Humanitarian Law Advisor](https://trainergigs.com/job-micro1-871589f5-7a7e-498f-b121-90215edf6c9e?src=api) | micro1 | Other | 2026-11-07 |
 | \$80 to \$170/hr | [Irregular Warfare Expert](https://trainergigs.com/job-micro1-e01098f5-a33d-4706-bc91-3ba4863d9572?src=api) | micro1 | Other | 2026-11-04 |
 | \$80 to \$170/hr | [National Security Technology Expert](https://trainergigs.com/job-micro1-8ce00a2e-b05d-4644-9409-c944724a8ac3?src=api) | micro1 | Other | 2026-11-04 |
+| \$100 to \$150/hr | [Nephrologist](https://trainergigs.com/job-micro1-fee3f048-a229-4386-bf43-1890d891cfcd?src=api) | micro1 | Medicine | 2026-11-29 |
+| \$100 to \$150/hr | [Ophthalmologist](https://trainergigs.com/job-micro1-5810f305-bcc1-4b0a-bc20-875b32653220?src=api) | micro1 | Medicine | 2026-11-29 |
+| \$100 to \$150/hr | [Physician Expert Panel](https://trainergigs.com/job-micro1-704e63bd-803a-4de2-89ae-2c0d53becb19?src=api) | micro1 | Medicine | 2026-11-29 |
 | \$100 to \$150/hr | [Radiation Oncologist](https://trainergigs.com/job-micro1-9edded39-4798-484c-9973-1b1a5628cd19?src=api) | micro1 | Medicine | 2026-11-25 |
 | \$100 to \$145/hr | [AML / KYC Investigator / Financial Crime Compliance (Freelance, Remote, US Only)](https://trainergigs.com/job-braintrust-18188?src=api) | Braintrust | Finance | 2026-11-18 |
 | \$100 to \$145/hr | [Commodities Research Analyst (AI Training, Freelance, Remote, US Only)](https://trainergigs.com/job-braintrust-18191?src=api) | Braintrust | Science & Research | 2026-11-18 |
@@ -78,6 +81,6 @@
 | \$80 to \$120/hr, paid per task | [Aerodynamics Expert](https://trainergigs.com/job-micro1-fe5f2aeb-ec81-4511-8309-9ae96bab37f6?src=api) | micro1 | Other | 2026-11-16 |
 | \$80 to \$120/hr | [Scientist (Natural Sweetener Discovery)](https://trainergigs.com/job-micro1-131b694b-e7e3-439d-a097-39ed17a4045c?src=api) | micro1 | Science & Research | 2026-11-26 |
 
-Counted on 2026-11-28. Data: [TrainerGigs](https://trainergigs.com/?src=api)
+Counted on 2026-11-29. Data: [TrainerGigs](https://trainergigs.com/?src=api)
 
 A correction, or a role or platform to add: hello@trainergigs.com
