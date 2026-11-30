@@ -19,14 +19,9 @@
 | \$150/hr | [Offensive Cybersecurity Engineers: Build RL Environments for AI Evaluation](https://trainergigs.com/job-terac-342d43ab-ba49-4f68-bfbc-5edbdb097d56?src=api) | Terac | Software Engineering | 2026-11-09 |
 | \$147/hr | [Hardware Engineers: RTL Implementation and Evaluation Workflows](https://trainergigs.com/job-terac-3eaf59ca-ea71-4143-b283-a02f31ff9a71?src=api) | Terac | Software Engineering | 2026-10-31 |
 | \$140/hr | [Medical Doctor / Physician (Mexico Only)](https://trainergigs.com/job-micro1-a8c0d211-1f48-46aa-b552-fd1e3fb6c8ba?src=api) | micro1 | Medicine | 2026-11-20 |
-| \$85 to \$185/hr | [Aerospace Engineering Expert](https://trainergigs.com/job-micro1-6556d777-99c3-4325-960d-51031c3494fa?src=api) | micro1 | Applied Engineering | 2026-10-31 |
-| \$85 to \$185/hr | [Manufacturing & Industrial Engineering Expert](https://trainergigs.com/job-micro1-4a2fb544-c427-4da3-80bb-ee83ff4802bb?src=api) | micro1 | Applied Engineering | 2026-10-31 |
-| \$85 to \$185/hr | [Materials Science Expert](https://trainergigs.com/job-micro1-976d5b83-987d-45a2-9b30-f68bb810fdd6?src=api) | micro1 | Applied Engineering | 2026-10-31 |
 | \$100 to \$170/hr | [Physics Expert (Gravity and Holography)](https://trainergigs.com/job-micro1-6051f146-9e74-44ba-bd0e-6558aab95afa?src=api) | micro1 | Science & Research | 2026-11-14 |
 | \$100 to \$170/hr | [Physics Expert (PhD / Postdoc)](https://trainergigs.com/job-micro1-94cc73a6-b8fe-496a-a8ad-4a3466db76f4?src=api) | micro1 | Science & Research | 2026-11-14 |
 | \$100 to \$170/hr | [Physics Expert (Quantum Optics and Atomic Physics)](https://trainergigs.com/job-micro1-72c41508-c619-471f-acb1-3ea0c5231254?src=api) | micro1 | Science & Research | 2026-11-14 |
-| \$85 to \$185/hr | [Principal Engineer / Professor — Technical Expert](https://trainergigs.com/job-micro1-954f5912-19a0-45c9-bcad-ab62ace16283?src=api) | micro1 | Applied Engineering | 2026-10-31 |
-| \$85 to \$185/hr | [Semiconductor Engineering Expert](https://trainergigs.com/job-micro1-429cb072-8780-4bf4-afa3-788ee4853e43?src=api) | micro1 | Applied Engineering | 2026-10-31 |
 | \$95 to \$170/hr | [Operational Law Attorney (JAG) SME](https://trainergigs.com/job-micro1-59a35ba0-5494-4934-8eb9-bbf2b0eb25e8?src=api) | micro1 | Law | 2026-11-09 |
 | \$90 to \$170/hr | [Military Operations Expert](https://trainergigs.com/job-micro1-775e01a4-c2ea-47a4-ae2e-7c9e129a4409?src=api) | micro1 | Other | 2026-11-25 |
 | \$90 to \$170/hr | [Military Training and Readiness Advisor](https://trainergigs.com/job-micro1-cf209626-7a62-4d74-a629-8d324d339a71?src=api) | micro1 | Other | 2026-11-04 |
@@ -41,7 +36,6 @@
 | \$80 to \$170/hr | [National Security Technology Expert](https://trainergigs.com/job-micro1-8ce00a2e-b05d-4644-9409-c944724a8ac3?src=api) | micro1 | Other | 2026-11-04 |
 | \$100 to \$150/hr | [Nephrologist](https://trainergigs.com/job-micro1-fee3f048-a229-4386-bf43-1890d891cfcd?src=api) | micro1 | Medicine | 2026-11-29 |
 | \$100 to \$150/hr | [Ophthalmologist](https://trainergigs.com/job-micro1-5810f305-bcc1-4b0a-bc20-875b32653220?src=api) | micro1 | Medicine | 2026-11-29 |
-| \$100 to \$150/hr | [Physician Expert Panel](https://trainergigs.com/job-micro1-704e63bd-803a-4de2-89ae-2c0d53becb19?src=api) | micro1 | Medicine | 2026-11-29 |
 | \$100 to \$150/hr | [Radiation Oncologist](https://trainergigs.com/job-micro1-9edded39-4798-484c-9973-1b1a5628cd19?src=api) | micro1 | Medicine | 2026-11-25 |
 | \$100 to \$145/hr | [AML / KYC Investigator / Financial Crime Compliance (Freelance, Remote, US Only)](https://trainergigs.com/job-braintrust-18188?src=api) | Braintrust | Finance | 2026-11-18 |
 | \$100 to \$145/hr | [Commodities Research Analyst (AI Training, Freelance, Remote, US Only)](https://trainergigs.com/job-braintrust-18191?src=api) | Braintrust | Science & Research | 2026-11-18 |
@@ -71,7 +65,7 @@
 | \$50 to \$150/hr | [Join the Rise Data Labs Expert Talent Network](https://trainergigs.com/job-rise-data-labs-ad83e72c-c2cb-4ea9-beea-2776fd91147a?src=api) | Rise Data Labs | Other | 2026-11-19 |
 | \$50 to \$150/hr | [Legal & Paralegal Expert — AI Training & Evaluation](https://trainergigs.com/job-rise-data-labs-51f60ced-b58b-498a-9fa1-476746d82027?src=api) | Rise Data Labs | Law | 2026-10-31 |
 | \$50 to \$150/hr | [Radiologist — Medical Imaging AI Evaluation](https://trainergigs.com/job-rise-data-labs-594c4a60-b79c-492b-ad61-bff63333512e?src=api) | Rise Data Labs | Medicine | 2026-11-19 |
-| \$100/hr | [Compliance Experts: AI Training Tasks](https://trainergigs.com/job-terac-b4d5fdae-6d5b-44fc-8122-c5027df7fae7?src=api) | Terac | Finance | 2026-11-18 |
+| \$100/hr | [Compliance Experts: AI Training Tasks](https://trainergigs.com/job-terac-b4d5fdae-6d5b-44fc-8122-c5027df7fae7?src=api) | Terac | Finance | 2026-11-30 |
 | \$100/hr | [Data Analytics Experts: Benchmark Evaluation Project](https://trainergigs.com/job-terac-e0c66ca2-459c-49a4-8d40-c629a83963d5?src=api) | Terac | Other | 2026-11-18 |
 | \$100/hr | [Economists: Economic Analysis for AI Training](https://trainergigs.com/job-terac-4d65412b-b414-4522-b684-892c39e449dd?src=api) | Terac | Finance | 2026-11-12 |
 | \$100/hr | [Finance Experts: Develop Investment Scenarios for AI Training](https://trainergigs.com/job-terac-1f1279d6-46f9-48de-9ee3-1ce656c44db0?src=api) | Terac | Finance | 2026-11-18 |
@@ -79,8 +73,9 @@
 | \$100/hr | [P&C Insurance Experts: AI Training Tasks](https://trainergigs.com/job-terac-367416c1-93c8-43c7-8e72-8ec1d6a20d63?src=api) | Terac | Finance | 2026-11-12 |
 | \$100/hr | [Product Managers: Paid Assessment for AI Training](https://trainergigs.com/job-terac-ec78d0cb-e906-4428-97bb-7cf916be7fb6?src=api) | Terac | Other | 2026-11-18 |
 | \$80 to \$120/hr, paid per task | [Aerodynamics Expert](https://trainergigs.com/job-micro1-fe5f2aeb-ec81-4511-8309-9ae96bab37f6?src=api) | micro1 | Other | 2026-11-16 |
+| \$80 to \$120/hr | [Physician Expert Panel](https://trainergigs.com/job-micro1-704e63bd-803a-4de2-89ae-2c0d53becb19?src=api) | micro1 | Medicine | 2026-11-29 |
 | \$80 to \$120/hr | [Scientist (Natural Sweetener Discovery)](https://trainergigs.com/job-micro1-131b694b-e7e3-439d-a097-39ed17a4045c?src=api) | micro1 | Science & Research | 2026-11-26 |
 
-Counted on 2026-11-29. Data: [TrainerGigs](https://trainergigs.com/?src=api)
+Counted on 2026-11-30. Data: [TrainerGigs](https://trainergigs.com/?src=api)
 
 A correction, or a role or platform to add: hello@trainergigs.com
