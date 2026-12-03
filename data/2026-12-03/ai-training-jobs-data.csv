@@ -1,0 +1,151 @@
+platform,field,open_roles,roles_with_hourly_pay,median_listed_hourly_usd,posted_last_7_days,countries_named,feed_read,kind
+Invisible,Language & Audio,329,329,36.5,0,0,2026-12-03,role
+Invisible,Other,86,83,35.5,0,0,2026-12-03,role
+Invisible,Science & Research,54,54,36.5,0,0,2026-12-03,role
+Invisible,Software Engineering,47,46,36.5,0,0,2026-12-03,role
+Invisible,Finance,19,19,36.5,0,0,2026-12-03,role
+Invisible,Medicine,15,15,36.5,0,0,2026-12-03,role
+Invisible,Business & Operations,9,7,,0,0,2026-12-03,role
+Invisible,Arts & Design,8,7,,0,0,2026-12-03,role
+Invisible,Generalist,4,4,,0,0,2026-12-03,role
+Invisible,Law,4,3,,0,0,2026-12-03,role
+Alignerr,Language & Audio,162,162,22.5,0,0,2026-12-03,role
+Alignerr,Software Engineering,130,130,62.5,0,0,2026-12-03,role
+Alignerr,Business & Operations,82,82,35.0,0,1,2026-12-03,role
+Alignerr,Science & Research,64,64,82.5,0,0,2026-12-03,role
+Alignerr,Finance,38,38,72.5,0,0,2026-12-03,role
+Alignerr,Medicine,23,23,60.0,0,0,2026-12-03,role
+Alignerr,Generalist,16,16,80.0,0,0,2026-12-03,role
+Alignerr,Other,15,15,52.5,0,0,2026-12-03,role
+Alignerr,Arts & Design,2,2,,0,0,2026-12-03,role
+Alignerr,Education,2,2,,0,0,2026-12-03,role
+Respondent,Research Studies,358,0,,111,2,2026-12-03,study
+Respondent,Finance,46,0,,11,0,2026-12-03,study
+micro1,Other,102,96,70.0,38,59,2026-12-03,role
+micro1,Medicine,42,39,90.0,13,58,2026-12-03,role
+micro1,Law,35,31,95.0,7,58,2026-12-03,role
+micro1,Applied Engineering,24,21,67.5,1,58,2026-12-03,role
+micro1,Generalist,19,12,33.0,1,58,2026-12-03,role
+micro1,Language & Audio,19,19,30.5,0,61,2026-12-03,role
+micro1,Science & Research,18,11,135.0,0,58,2026-12-03,role
+micro1,Finance,17,16,67.5,2,58,2026-12-03,role
+micro1,Software Engineering,16,4,,1,58,2026-12-03,role
+micro1,Arts & Design,15,14,77.5,1,58,2026-12-03,role
+micro1,Business & Operations,14,14,61.25,5,58,2026-12-03,role
+micro1,Robotics,12,11,14.5,3,58,2026-12-03,role
+micro1,AI & Machine Learning,10,4,,1,58,2026-12-03,role
+micro1,Retail & Hospitality,5,5,,4,58,2026-12-03,role
+micro1,Education,3,3,,0,58,2026-12-03,role
+micro1,Cybersecurity,2,2,,0,1,2026-12-03,role
+micro1,Data Analysis,1,1,,1,2,2026-12-03,role
+micro1,Humanities,1,1,,0,58,2026-12-03,role
+micro1,Skilled Trades Construction,1,0,,0,58,2026-12-03,role
+Welo Data,Language & Audio,245,81,21.9,3,95,2026-12-03,role
+Welo Data,Other,55,4,,1,36,2026-12-03,role
+Welo Data,Business & Operations,13,0,,0,0,2026-12-03,role
+Welo Data,Software Engineering,12,6,,0,8,2026-12-03,role
+Welo Data,Arts & Design,3,3,,0,1,2026-12-03,role
+Welo Data,Medicine,3,0,,0,0,2026-12-03,role
+Welo Data,Finance,1,1,,0,1,2026-12-03,role
+Mercor,Language & Audio,84,82,40.0,0,107,2026-12-03,role
+Mercor,Medicine,37,34,170.0,1,2,2026-12-03,role
+Mercor,Software Engineering,33,30,90.0,1,107,2026-12-03,role
+Mercor,Finance,29,20,85.0,2,107,2026-12-03,role
+Mercor,Arts & Design,26,26,53.5,0,107,2026-12-03,role
+Mercor,Science & Research,24,22,112.5,0,107,2026-12-03,role
+Mercor,Applied Engineering,22,22,80.0,1,107,2026-12-03,role
+Mercor,Business & Operations,15,15,72.5,1,107,2026-12-03,role
+Mercor,Data Analysis,11,11,65.0,1,110,2026-12-03,role
+Mercor,Other,9,9,85.0,1,107,2026-12-03,role
+Mercor,Law,8,7,,1,6,2026-12-03,role
+Mercor,Generalist,1,0,,0,1,2026-12-03,role
+Turing,Other,54,1,,1,11,2026-12-03,role
+Turing,Language & Audio,49,15,15.0,0,0,2026-12-03,role
+Turing,Software Engineering,48,2,,0,16,2026-12-03,role
+Turing,Finance,25,0,,0,1,2026-12-03,role
+Turing,Medicine,18,0,,0,0,2026-12-03,role
+Turing,Science & Research,17,0,,0,10,2026-12-03,role
+Turing,Arts & Design,6,0,,0,0,2026-12-03,role
+Turing,Business & Operations,6,0,,0,0,2026-12-03,role
+Turing,Generalist,3,1,,0,0,2026-12-03,role
+DataAnnotation,Language & Audio,41,0,,0,0,2026-12-03,role
+DataAnnotation,Finance,24,0,,0,0,2026-12-03,role
+DataAnnotation,Medicine,17,0,,0,0,2026-12-03,role
+DataAnnotation,Software Engineering,17,0,,0,0,2026-12-03,role
+DataAnnotation,Other,16,0,,0,0,2026-12-03,role
+DataAnnotation,Science & Research,8,0,,0,0,2026-12-03,role
+DataAnnotation,Law,6,0,,0,0,2026-12-03,role
+DataAnnotation,Arts & Design,2,0,,0,0,2026-12-03,role
+DataAnnotation,Business & Operations,1,0,,0,0,2026-12-03,role
+DataAnnotation,Generalist,1,0,,0,0,2026-12-03,role
+Rise Data Labs,Language & Audio,38,28,30.0,0,220,2026-12-03,role
+Rise Data Labs,Other,25,18,30.0,0,220,2026-12-03,role
+Rise Data Labs,Science & Research,21,17,32.5,0,220,2026-12-03,role
+Rise Data Labs,Software Engineering,12,12,31.25,0,220,2026-12-03,role
+Rise Data Labs,Business & Operations,6,3,,0,220,2026-12-03,role
+Rise Data Labs,Finance,6,5,,0,220,2026-12-03,role
+Rise Data Labs,Medicine,5,3,,0,220,2026-12-03,role
+Rise Data Labs,Arts & Design,4,4,,0,220,2026-12-03,role
+Rise Data Labs,Law,2,1,,0,220,2026-12-03,role
+Rise Data Labs,Generalist,1,1,,0,220,2026-12-03,role
+Terac,Other,13,7,,2,0,2026-12-03,role
+Terac,Software Engineering,11,4,,5,1,2026-12-03,role
+Terac,Finance,9,5,,2,0,2026-12-03,role
+Terac,Science & Research,4,1,,1,0,2026-12-03,role
+Terac,Business & Operations,3,0,,1,0,2026-12-03,role
+Terac,Arts & Design,2,2,,1,0,2026-12-03,role
+Terac,Law,2,2,,1,1,2026-12-03,role
+Terac,Generalist,1,1,,0,0,2026-12-03,role
+Terac,Medicine,1,1,,1,0,2026-12-03,role
+Volga Partners,Other,11,6,,7,15,2026-12-03,role
+Volga Partners,Finance,10,4,,4,17,2026-12-03,role
+Volga Partners,Language & Audio,5,3,,0,13,2026-12-03,role
+Volga Partners,Law,3,0,,0,8,2026-12-03,role
+Volga Partners,Software Engineering,3,0,,2,10,2026-12-03,role
+Volga Partners,Science & Research,1,0,,0,1,2026-12-03,role
+Sigma AI,Language & Audio,27,0,,21,10,2026-12-03,role
+Sigma AI,Other,1,0,,1,1,2026-12-03,role
+Innodata,Other,18,0,,0,0,2026-12-03,role
+Innodata,Language & Audio,7,0,,0,0,2026-12-03,role
+Innodata,Business & Operations,1,0,,0,0,2026-12-03,role
+Mindrift,Generalist,6,0,,4,29,2026-12-03,role
+Mindrift,Medicine,6,0,,6,14,2026-12-03,role
+Mindrift,Other,6,0,,6,14,2026-12-03,role
+Mindrift,Arts & Design,2,0,,2,1,2026-12-03,role
+Mindrift,Finance,1,0,,1,1,2026-12-03,role
+Vetto AI,Other,7,0,,0,0,2026-12-03,role
+Vetto AI,Business & Operations,3,0,,0,0,2026-12-03,role
+Vetto AI,Finance,3,0,,0,0,2026-12-03,role
+Vetto AI,Software Engineering,3,0,,0,0,2026-12-03,role
+Vetto AI,Medicine,2,0,,0,0,2026-12-03,role
+Vetto AI,Science & Research,2,0,,0,0,2026-12-03,role
+Vetto AI,Law,1,0,,0,0,2026-12-03,role
+xAI,Other,7,7,,7,4,2026-12-03,role
+xAI,Science & Research,6,6,,6,5,2026-12-03,role
+xAI,Language & Audio,4,4,,4,4,2026-12-03,role
+xAI,Arts & Design,1,1,,1,4,2026-12-03,role
+xAI,Law,1,1,,1,4,2026-12-03,role
+xAI,Medicine,1,1,,1,5,2026-12-03,role
+Lionbridge,Language & Audio,13,12,11.0,1,6,2026-12-03,role
+Lionbridge,Other,1,0,,0,0,2026-12-03,role
+Scale AI,Other,3,0,,0,3,2026-12-03,role
+Scale AI,Arts & Design,1,1,,0,0,2026-12-03,role
+Scale AI,Finance,1,0,,0,3,2026-12-03,role
+Scale AI,Law,1,0,,0,3,2026-12-03,role
+Scale AI,Medicine,1,0,,0,3,2026-12-03,role
+Scale AI,Science & Research,1,1,,0,0,2026-12-03,role
+Cohere,Other,3,0,,0,0,2026-12-03,role
+Cohere,Finance,1,0,,0,0,2026-12-03,role
+Cohere,Language & Audio,1,0,,0,0,2026-12-03,role
+Cohere,Science & Research,1,0,,0,0,2026-12-03,role
+Cohere,Software Engineering,1,0,,0,0,2026-12-03,role
+Elsevier Health,Medicine,5,5,,1,0,2026-12-03,role
+Affirm,Education,4,0,,0,0,2026-12-03,role
+Anthropic,Other,2,0,,0,0,2026-12-03,role
+Anthropic,Finance,1,0,,0,0,2026-12-03,role
+G2i,Software Engineering,1,1,,0,0,2026-12-03,role
+Mercury,Education,1,0,,0,0,2026-12-03,role
+OpenAI,Software Engineering,1,0,,0,0,2026-12-03,role
+Outlier,Finance,1,0,,0,1,2026-12-03,role
+Snorkel,Science & Research,1,0,,0,0,2026-12-03,role
+Together AI,Software Engineering,1,0,,0,0,2026-12-03,role
