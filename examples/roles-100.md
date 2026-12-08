@@ -20,6 +20,7 @@
 | \$150/hr | [Accounting & QuickBooks Expert \| Global](https://trainergigs.com/job-rise-data-labs-5a0e0353-21f2-4010-bb31-79a76983c50f?src=api) | Rise Data Labs | Finance | 2026-09-10 |
 | \$150/hr | [Finance Expert - AI Training & Evaluation \| Global](https://trainergigs.com/job-rise-data-labs-043e7c7d-552e-41fc-8fdf-1968004737fc?src=api) | Rise Data Labs | Finance | 2026-08-19 |
 | \$150/hr | [Finance Expert - AI Training & Evaluation \| US, Canada & Europe](https://trainergigs.com/job-rise-data-labs-e685422b-44ed-4a2a-af8f-4b81bc2521a1?src=api) | Rise Data Labs | Finance | 2026-08-19 |
+| \$90 to \$200/hr | [Derivatives Counsel](https://trainergigs.com/job-micro1-7a9a3982-00c0-4dbf-9d7d-14fb9d83b103?src=api) | micro1 | Law | 2026-12-04 |
 | \$140/hr | [Medical Doctor / Physician (Mexico Only)](https://trainergigs.com/job-micro1-a8c0d211-1f48-46aa-b552-fd1e3fb6c8ba?src=api) | micro1 | Medicine | 2026-11-20 |
 | \$100 to \$170/hr | [Physics Expert (Gravity and Holography)](https://trainergigs.com/job-micro1-6051f146-9e74-44ba-bd0e-6558aab95afa?src=api) | micro1 | Science & Research | 2026-11-14 |
 | \$100 to \$170/hr | [Physics Expert (PhD / Postdoc)](https://trainergigs.com/job-micro1-94cc73a6-b8fe-496a-a8ad-4a3466db76f4?src=api) | micro1 | Science & Research | 2026-11-14 |
@@ -30,8 +31,6 @@
 | \$90 to \$170/hr | [Military Intelligence & Surveillance Expert](https://trainergigs.com/job-micro1-3db9fb39-3cb9-4111-bfee-d097e7c8c62d?src=api) | micro1 | Other | 2026-12-04 |
 | \$90 to \$170/hr | [Military Intelligence & Surveillance Expert - Russian Speaking](https://trainergigs.com/job-micro1-a07fa43e-15ea-4e34-b06c-18c3a6ce4943?src=api) | micro1 | Other | 2026-12-05 |
 | \$90 to \$170/hr | [Military Intelligence & Surveillance Expert – French Speaking](https://trainergigs.com/job-micro1-16814b19-23b2-432c-98a4-c91126261d2c?src=api) | micro1 | Other | 2026-12-04 |
-| \$90 to \$170/hr | [Military Intelligence & Surveillance Expert – Japanese Speaking](https://trainergigs.com/job-micro1-4fd8cc61-3ff8-4f59-b8f8-57abf4aaa130?src=api) | micro1 | Other | 2026-12-07 |
-| \$90 to \$170/hr | [Military Intelligence & Surveillance Expert – Spanish Speaking](https://trainergigs.com/job-micro1-f012b7b2-6e66-4c35-a733-9740f759588c?src=api) | micro1 | Other | 2026-12-07 |
 | \$90 to \$170/hr | [Military Operations Expert](https://trainergigs.com/job-micro1-775e01a4-c2ea-47a4-ae2e-7c9e129a4409?src=api) | micro1 | Other | 2026-11-25 |
 | \$90 to \$170/hr | [Military Operations Expert – EU](https://trainergigs.com/job-micro1-f07843d1-7aee-48a7-be5b-b0300a1a4fb6?src=api) | micro1 | Other | 2026-12-02 |
 | \$90 to \$170/hr | [Military Operations Expert – French Speaking](https://trainergigs.com/job-micro1-e8c61fab-69ee-4c3f-af90-463af6812e17?src=api) | micro1 | Other | 2026-12-04 |
@@ -73,12 +72,13 @@
 | \$90 to \$155/hr | [Optomechanical Design Engineer — Precision CNC Parts (Remote)](https://trainergigs.com/job-micro1-0e974b30-6b11-4670-b70d-b18075b08793?src=api) | micro1 | Applied Engineering | 2026-11-25 |
 | \$70 to \$170/hr | [Geopolitical Risk Advisor](https://trainergigs.com/job-micro1-05b4eaa2-159e-48da-92d4-16a08852ee26?src=api) | micro1 | Other | 2026-12-02 |
 | \$115/hr | [Legal Professionals: Task Writing for AI Training](https://trainergigs.com/job-terac-8d9929fc-9077-4d69-a2e2-e3612c06b4cd?src=api) | Terac | Law | 2026-12-01 |
+| \$80 to \$150/hr | [Attorney, Legal Research and Analysis Expert](https://trainergigs.com/job-micro1-4eaceca8-77fd-4953-bab2-4f046c6f8f47?src=api) | micro1 | Law | 2026-12-07 |
 | \$90 to \$140/hr | [Counterintelligence Technology & Program SME — AI Evaluation (Contract)](https://trainergigs.com/job-micro1-69ce4f10-b0cc-4ca0-93d4-ad306254e0cc?src=api) | micro1 | AI & Machine Learning | 2026-11-10 |
 | \$70 to \$150/hr | [Advanced Sciences PhD Expert — AI Training & Evaluation](https://trainergigs.com/job-rise-data-labs-03a1ccca-de9b-4b1b-a4af-862dd6fc4a73?src=api) | Rise Data Labs | Science & Research | 2026-11-19 |
 | \$110/hr | [Business Professionals: Presentation Slide Deck Evaluation for AI Training](https://trainergigs.com/job-terac-f67d2c61-8510-449d-8f94-45ff76d03433?src=api) | Terac | Arts & Design | 2026-12-02 |
 | \$110/hr | [Software Engineers & Data Scientists: AI Slide Deck Evaluation](https://trainergigs.com/job-terac-c6c49c26-5229-4bd4-900c-cae1660caf48?src=api) | Terac | Science & Research | 2026-12-02 |
-| \$90 to \$130/hr | [Derivatives Counsel](https://trainergigs.com/job-micro1-7a9a3982-00c0-4dbf-9d7d-14fb9d83b103?src=api) | micro1 | Law | 2026-12-04 |
 | \$90 to \$130/hr | [Engineering Education Practitioner – Learning & Assessment Specialist](https://trainergigs.com/job-micro1-53b35cc0-377e-4c11-b23f-289b0cf02a72?src=api) | micro1 | Education | 2026-11-25 |
+| \$100 to \$120/hr | [Hospitalist Physician \| Locum Tenens](https://trainergigs.com/job-micro1-214bb4e7-e5e4-40a6-b1fa-857ca9ecc4cc?src=api) | micro1 | Medicine | 2026-12-08 |
 | \$50 to \$170/hr | [Humanitarian Aid Representative](https://trainergigs.com/job-micro1-9d176b25-4fdc-452e-8a49-febf8383c01a?src=api) | micro1 | Other | 2026-12-02 |
 | \$90 to \$130/hr | [Investment Funds Attorney](https://trainergigs.com/job-micro1-cdedef83-de80-4201-a659-7a88496f1212?src=api) | micro1 | Law | 2026-12-01 |
 | \$90 to \$130/hr | [Lawyer](https://trainergigs.com/job-micro1-ef8f456c-dbba-4194-8568-20f4347ad7c3?src=api) | micro1 | Law | 2026-12-04 |
@@ -107,6 +107,6 @@
 | \$80 to \$120/hr | [Senior Book Editor](https://trainergigs.com/job-micro1-915f8f0e-567a-49c0-aa3a-f2f37f325644?src=api) | micro1 | Other | 2026-12-03 |
 | \$80 to \$120/hr, paid per task | [Senior Software Engineer](https://trainergigs.com/job-micro1-4576465c-1e27-4f52-b18b-be3c85a9fc10?src=api) | micro1 | Software Engineering | 2026-11-08 |
 
-Counted on 2026-12-07. Data: [TrainerGigs](https://trainergigs.com/?src=api)
+Counted on 2026-12-08. Data: [TrainerGigs](https://trainergigs.com/?src=api)
 
 A correction, or a role or platform to add: hello@trainergigs.com
