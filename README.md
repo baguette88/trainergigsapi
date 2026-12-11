@@ -13,7 +13,7 @@ Looking for the jobs themselves? Search every open role by field, country and li
 The files and every field are described on the site's [open data page](https://trainergigs.com/open-data?src=github), with a machine-readable description at [openapi.json](https://trainergigs.com/openapi.json). Short, dated answers to common questions about AI training work, such as what it pays and which countries can apply, are on the [questions page](https://trainergigs.com/ai-training-jobs-faq?src=github). The board also has a free [resume builder](https://trainergigs.com/?src=github#create-resume).
 
 <!-- counts:start -->
-On Dec 10, 2026 the daily file stated **2,947 open roles on 28 platforms**, and 378 paid research studies, which it counts apart. The median listed pay was $36.50 an hour, across 2,026 roles that state hourly pay. The middle half list $35 to $77.50.
+On Dec 11, 2026 the daily file stated **2,965 open roles on 28 platforms**, and 385 paid research studies, which it counts apart. The median listed pay was $40 an hour, across 2,043 roles that state hourly pay. The middle half list $35.50 to $80.
 <!-- counts:end -->
 
 **On this page:** [Quick start](#quick-start) · [Install](#install) · [What you can build](#what-you-can-build) · [The files](#the-files) · [A role](#a-role) · [Filters and commands](#filters-and-commands) · [Recipes](#recipes) · [How the files are served](#how-the-files-are-served) · [Field reference](#field-reference) · [How the numbers are counted](#how-the-numbers-are-counted) · [The dated archive](#the-dated-archive) · [Versions](#versions) · [Terms](#terms)
