@@ -16,11 +16,11 @@
  },
  "comparability": "Daily role counts exclude whole study panels. Weekly role counts exclude listings in the research-studies field only, so the two counts can differ even on the same day. Compare counts only when their counting rule, date and platform coverage match.",
  "totals": {
-  "open_roles": 2929,
+  "open_roles": 2878,
   "platforms_with_open_roles": 27,
-  "paid_research_studies": 408,
-  "roles_that_state_pay": 2128,
-  "roles_with_hourly_pay": 2028,
+  "paid_research_studies": 400,
+  "roles_that_state_pay": 2094,
+  "roles_with_hourly_pay": 2002,
   "median_listed_hourly_usd": 36.5,
   "q1_listed_hourly_usd": 35.0,
   "q3_listed_hourly_usd": 80.0
@@ -258,12 +258,34 @@
    "kind": "role"
   },
   {
+   "platform": "Respondent",
+   "field": "Research Studies",
+   "open_roles": 355,
+   "roles_with_hourly_pay": 0,
+   "median_listed_hourly_usd": null,
+   "posted_last_7_days": 112,
+   "countries_named": 2,
+   "feed_read": "2026-12-16",
+   "kind": "study"
+  },
+  {
+   "platform": "Respondent",
+   "field": "Finance",
+   "open_roles": 45,
+   "roles_with_hourly_pay": 0,
+   "median_listed_hourly_usd": null,
+   "posted_last_7_days": 19,
+   "countries_named": 0,
+   "feed_read": "2026-12-16",
+   "kind": "study"
+  },
+  {
    "platform": "micro1",
    "field": "Other",
-   "open_roles": 110,
-   "roles_with_hourly_pay": 100,
+   "open_roles": 105,
+   "roles_with_hourly_pay": 99,
    "median_listed_hourly_usd": 85.0,
-   "posted_last_7_days": 7,
+   "posted_last_7_days": 8,
    "countries_named": 60,
    "feed_read": "2026-12-16",
    "kind": "role"
@@ -282,9 +304,9 @@
   {
    "platform": "micro1",
    "field": "Law",
-   "open_roles": 52,
-   "roles_with_hourly_pay": 49,
-   "median_listed_hourly_usd": 115.0,
+   "open_roles": 45,
+   "roles_with_hourly_pay": 43,
+   "median_listed_hourly_usd": 110.0,
    "posted_last_7_days": 14,
    "countries_named": 58,
    "feed_read": "2026-12-16",
@@ -293,21 +315,10 @@
   {
    "platform": "micro1",
    "field": "Language & Audio",
-   "open_roles": 39,
-   "roles_with_hourly_pay": 27,
-   "median_listed_hourly_usd": 30.5,
+   "open_roles": 31,
+   "roles_with_hourly_pay": 19,
+   "median_listed_hourly_usd": 23.0,
    "posted_last_7_days": 30,
-   "countries_named": 58,
-   "feed_read": "2026-12-16",
-   "kind": "role"
-  },
-  {
-   "platform": "micro1",
-   "field": "Software Engineering",
-   "open_roles": 24,
-   "roles_with_hourly_pay": 14,
-   "median_listed_hourly_usd": 91.25,
-   "posted_last_7_days": 7,
    "countries_named": 58,
    "feed_read": "2026-12-16",
    "kind": "role"
@@ -319,6 +330,17 @@
    "roles_with_hourly_pay": 13,
    "median_listed_hourly_usd": 57.5,
    "posted_last_7_days": 5,
+   "countries_named": 58,
+   "feed_read": "2026-12-16",
+   "kind": "role"
+  },
+  {
+   "platform": "micro1",
+   "field": "Software Engineering",
+   "open_roles": 22,
+   "roles_with_hourly_pay": 12,
+   "median_listed_hourly_usd": 92.5,
+   "posted_last_7_days": 7,
    "countries_named": 58,
    "feed_read": "2026-12-16",
    "kind": "role"
@@ -402,17 +424,6 @@
   },
   {
    "platform": "micro1",
-   "field": "AI & Machine Learning",
-   "open_roles": 6,
-   "roles_with_hourly_pay": 2,
-   "median_listed_hourly_usd": null,
-   "posted_last_7_days": 0,
-   "countries_named": 58,
-   "feed_read": "2026-12-16",
-   "kind": "role"
-  },
-  {
-   "platform": "micro1",
    "field": "Retail & Hospitality",
    "open_roles": 5,
    "roles_with_hourly_pay": 5,
@@ -429,6 +440,17 @@
    "roles_with_hourly_pay": 2,
    "median_listed_hourly_usd": null,
    "posted_last_7_days": 2,
+   "countries_named": 58,
+   "feed_read": "2026-12-16",
+   "kind": "role"
+  },
+  {
+   "platform": "micro1",
+   "field": "AI & Machine Learning",
+   "open_roles": 2,
+   "roles_with_hourly_pay": 1,
+   "median_listed_hourly_usd": null,
+   "posted_last_7_days": 0,
    "countries_named": 58,
    "feed_read": "2026-12-16",
    "kind": "role"
@@ -467,33 +489,11 @@
    "kind": "role"
   },
   {
-   "platform": "Respondent",
-   "field": "Research Studies",
-   "open_roles": 362,
-   "roles_with_hourly_pay": 0,
-   "median_listed_hourly_usd": null,
-   "posted_last_7_days": 99,
-   "countries_named": 2,
-   "feed_read": "2026-12-16",
-   "kind": "study"
-  },
-  {
-   "platform": "Respondent",
-   "field": "Finance",
-   "open_roles": 46,
-   "roles_with_hourly_pay": 0,
-   "median_listed_hourly_usd": null,
-   "posted_last_7_days": 20,
-   "countries_named": 0,
-   "feed_read": "2026-12-16",
-   "kind": "study"
-  },
-  {
    "platform": "Welo Data",
    "field": "Language & Audio",
-   "open_roles": 243,
-   "roles_with_hourly_pay": 84,
-   "median_listed_hourly_usd": 21.9,
+   "open_roles": 227,
+   "roles_with_hourly_pay": 75,
+   "median_listed_hourly_usd": 20.3,
    "posted_last_7_days": 1,
    "countries_named": 95,
    "feed_read": "2026-12-16",
@@ -700,7 +700,7 @@
   {
    "platform": "Turing",
    "field": "Other",
-   "open_roles": 51,
+   "open_roles": 49,
    "roles_with_hourly_pay": 1,
    "median_listed_hourly_usd": null,
    "posted_last_7_days": 1,
@@ -1129,10 +1129,10 @@
   {
    "platform": "Terac",
    "field": "Arts & Design",
-   "open_roles": 2,
-   "roles_with_hourly_pay": 2,
+   "open_roles": 3,
+   "roles_with_hourly_pay": 3,
    "median_listed_hourly_usd": null,
-   "posted_last_7_days": 0,
+   "posted_last_7_days": 1,
    "countries_named": 0,
    "feed_read": "2026-12-16",
    "kind": "role"
@@ -1226,61 +1226,6 @@
    "kind": "role"
   },
   {
-   "platform": "Mindrift",
-   "field": "Arts & Design",
-   "open_roles": 8,
-   "roles_with_hourly_pay": 0,
-   "median_listed_hourly_usd": null,
-   "posted_last_7_days": 4,
-   "countries_named": 71,
-   "feed_read": "2026-12-16",
-   "kind": "role"
-  },
-  {
-   "platform": "Mindrift",
-   "field": "Medicine",
-   "open_roles": 6,
-   "roles_with_hourly_pay": 0,
-   "median_listed_hourly_usd": null,
-   "posted_last_7_days": 6,
-   "countries_named": 15,
-   "feed_read": "2026-12-16",
-   "kind": "role"
-  },
-  {
-   "platform": "Mindrift",
-   "field": "Other",
-   "open_roles": 6,
-   "roles_with_hourly_pay": 0,
-   "median_listed_hourly_usd": null,
-   "posted_last_7_days": 1,
-   "countries_named": 15,
-   "feed_read": "2026-12-16",
-   "kind": "role"
-  },
-  {
-   "platform": "Mindrift",
-   "field": "Language & Audio",
-   "open_roles": 2,
-   "roles_with_hourly_pay": 0,
-   "median_listed_hourly_usd": null,
-   "posted_last_7_days": 1,
-   "countries_named": 70,
-   "feed_read": "2026-12-16",
-   "kind": "role"
-  },
-  {
-   "platform": "Mindrift",
-   "field": "Finance",
-   "open_roles": 1,
-   "roles_with_hourly_pay": 0,
-   "median_listed_hourly_usd": null,
-   "posted_last_7_days": 0,
-   "countries_named": 1,
-   "feed_read": "2026-12-16",
-   "kind": "role"
-  },
-  {
    "platform": "Vetto AI",
    "field": "Other",
    "open_roles": 7,
@@ -1354,6 +1299,50 @@
    "median_listed_hourly_usd": null,
    "posted_last_7_days": 0,
    "countries_named": 0,
+   "feed_read": "2026-12-16",
+   "kind": "role"
+  },
+  {
+   "platform": "Mindrift",
+   "field": "Arts & Design",
+   "open_roles": 6,
+   "roles_with_hourly_pay": 0,
+   "median_listed_hourly_usd": null,
+   "posted_last_7_days": 4,
+   "countries_named": 70,
+   "feed_read": "2026-12-16",
+   "kind": "role"
+  },
+  {
+   "platform": "Mindrift",
+   "field": "Medicine",
+   "open_roles": 3,
+   "roles_with_hourly_pay": 0,
+   "median_listed_hourly_usd": null,
+   "posted_last_7_days": 3,
+   "countries_named": 14,
+   "feed_read": "2026-12-16",
+   "kind": "role"
+  },
+  {
+   "platform": "Mindrift",
+   "field": "Other",
+   "open_roles": 3,
+   "roles_with_hourly_pay": 0,
+   "median_listed_hourly_usd": null,
+   "posted_last_7_days": 1,
+   "countries_named": 15,
+   "feed_read": "2026-12-16",
+   "kind": "role"
+  },
+  {
+   "platform": "Mindrift",
+   "field": "Language & Audio",
+   "open_roles": 2,
+   "roles_with_hourly_pay": 0,
+   "median_listed_hourly_usd": null,
+   "posted_last_7_days": 1,
+   "countries_named": 70,
    "feed_read": "2026-12-16",
    "kind": "role"
   },
@@ -1525,10 +1514,10 @@
   {
    "platform": "OpenAI",
    "field": "Business & Operations",
-   "open_roles": 1,
+   "open_roles": 2,
    "roles_with_hourly_pay": 0,
    "median_listed_hourly_usd": null,
-   "posted_last_7_days": 0,
+   "posted_last_7_days": 1,
    "countries_named": 0,
    "feed_read": "2026-12-16",
    "kind": "role"

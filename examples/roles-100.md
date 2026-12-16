@@ -126,7 +126,6 @@
 | \$100/hr | [Government and Public Policy Professionals: AI Training Tasks](https://trainergigs.com/job-terac-4e24cf6b-6d60-43d8-acd1-5d799779c1cc?src=api) | Terac | Other | 2026-11-18 |
 | \$100/hr | [Product Managers: Paid Assessment for AI Training](https://trainergigs.com/job-terac-ec78d0cb-e906-4428-97bb-7cf916be7fb6?src=api) | Terac | Other | 2026-11-18 |
 | \$100/hr | [SMB Hiring Managers: Evaluating AI Agents for Junior Roles](https://trainergigs.com/job-terac-ee72dafc-2a6c-44be-a29d-0372d89d6e2d?src=api) | Terac | Other | 2026-12-12 |
-| \$80 to \$120/hr, paid per task | [Aerodynamics Expert](https://trainergigs.com/job-micro1-fe5f2aeb-ec81-4511-8309-9ae96bab37f6?src=api) | micro1 | Other | 2026-11-16 |
 | \$80 to \$120/hr | [CAM Programmer (Autodesk Fusion)](https://trainergigs.com/job-micro1-9e71c046-bf91-4a80-a3a5-084703ed068b?src=api) | micro1 | Other | 2026-11-30 |
 | \$80 to \$120/hr | [Orthopedic Surgery](https://trainergigs.com/job-micro1-e7179846-9c79-4c72-bdbd-3c81d0a5e690?src=api) | micro1 | Medicine | 2026-12-04 |
 | \$80 to \$120/hr | [Physician Expert Panel](https://trainergigs.com/job-micro1-704e63bd-803a-4de2-89ae-2c0d53becb19?src=api) | micro1 | Medicine | 2026-11-29 |

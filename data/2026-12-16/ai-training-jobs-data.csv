@@ -19,12 +19,14 @@ Alignerr,Generalist,17,17,80.0,0,0,2026-12-16,role
 Alignerr,Other,15,15,52.5,0,0,2026-12-16,role
 Alignerr,Arts & Design,2,2,,0,0,2026-12-16,role
 Alignerr,Education,2,2,,0,0,2026-12-16,role
-micro1,Other,110,100,85.0,7,60,2026-12-16,role
+Respondent,Research Studies,355,0,,112,2,2026-12-16,study
+Respondent,Finance,45,0,,19,0,2026-12-16,study
+micro1,Other,105,99,85.0,8,60,2026-12-16,role
 micro1,Medicine,63,58,90.0,4,58,2026-12-16,role
-micro1,Law,52,49,115.0,14,58,2026-12-16,role
-micro1,Language & Audio,39,27,30.5,30,58,2026-12-16,role
-micro1,Software Engineering,24,14,91.25,7,58,2026-12-16,role
+micro1,Law,45,43,110.0,14,58,2026-12-16,role
+micro1,Language & Audio,31,19,23.0,30,58,2026-12-16,role
 micro1,Finance,22,13,57.5,5,58,2026-12-16,role
+micro1,Software Engineering,22,12,92.5,7,58,2026-12-16,role
 micro1,Applied Engineering,18,15,122.5,4,58,2026-12-16,role
 micro1,Science & Research,16,8,85.0,0,58,2026-12-16,role
 micro1,Business & Operations,15,15,62.5,3,58,2026-12-16,role
@@ -32,15 +34,13 @@ micro1,Robotics,13,12,16.0,3,60,2026-12-16,role
 micro1,Generalist,12,8,14.5,1,58,2026-12-16,role
 micro1,Arts & Design,8,4,,3,61,2026-12-16,role
 micro1,Education,8,8,105.0,4,58,2026-12-16,role
-micro1,AI & Machine Learning,6,2,,0,58,2026-12-16,role
 micro1,Retail & Hospitality,5,5,,0,58,2026-12-16,role
 micro1,Cybersecurity,4,2,,2,58,2026-12-16,role
+micro1,AI & Machine Learning,2,1,,0,58,2026-12-16,role
 micro1,Skilled Trades Construction,2,0,,0,58,2026-12-16,role
 micro1,Data Analysis,1,1,,0,2,2026-12-16,role
 micro1,Humanities,1,1,,0,58,2026-12-16,role
-Respondent,Research Studies,362,0,,99,2,2026-12-16,study
-Respondent,Finance,46,0,,20,0,2026-12-16,study
-Welo Data,Language & Audio,243,84,21.9,1,95,2026-12-16,role
+Welo Data,Language & Audio,227,75,20.3,1,95,2026-12-16,role
 Welo Data,Other,54,2,,0,36,2026-12-16,role
 Welo Data,Business & Operations,12,0,,0,0,2026-12-16,role
 Welo Data,Software Engineering,12,6,,0,8,2026-12-16,role
@@ -59,7 +59,7 @@ Mercor,Applied Engineering,15,15,77.5,0,107,2026-12-16,role
 Mercor,Data Analysis,9,9,65.0,0,110,2026-12-16,role
 Mercor,Law,7,7,,1,6,2026-12-16,role
 Turing,Language & Audio,75,23,15.0,26,4,2026-12-16,role
-Turing,Other,51,1,,1,11,2026-12-16,role
+Turing,Other,49,1,,1,11,2026-12-16,role
 Turing,Software Engineering,41,1,,0,11,2026-12-16,role
 Turing,Finance,25,0,,0,2,2026-12-16,role
 Turing,Medicine,20,0,,0,1,2026-12-16,role
@@ -98,7 +98,7 @@ Terac,Finance,9,6,,1,1,2026-12-16,role
 Terac,Software Engineering,7,1,,1,1,2026-12-16,role
 Terac,Business & Operations,4,0,,0,0,2026-12-16,role
 Terac,Science & Research,4,0,,1,0,2026-12-16,role
-Terac,Arts & Design,2,2,,0,0,2026-12-16,role
+Terac,Arts & Design,3,3,,1,0,2026-12-16,role
 Terac,Generalist,1,1,,0,0,2026-12-16,role
 Terac,Law,1,1,,0,1,2026-12-16,role
 Terac,Medicine,1,1,,0,0,2026-12-16,role
@@ -107,11 +107,6 @@ Innodata,Language & Audio,14,0,,8,0,2026-12-16,role
 Innodata,Finance,1,0,,1,0,2026-12-16,role
 Lionbridge,Language & Audio,27,24,12.0,0,5,2026-12-16,role
 Lionbridge,Other,1,0,,0,0,2026-12-16,role
-Mindrift,Arts & Design,8,0,,4,71,2026-12-16,role
-Mindrift,Medicine,6,0,,6,15,2026-12-16,role
-Mindrift,Other,6,0,,1,15,2026-12-16,role
-Mindrift,Language & Audio,2,0,,1,70,2026-12-16,role
-Mindrift,Finance,1,0,,0,1,2026-12-16,role
 Vetto AI,Other,7,0,,0,0,2026-12-16,role
 Vetto AI,Business & Operations,3,0,,0,0,2026-12-16,role
 Vetto AI,Finance,3,0,,0,0,2026-12-16,role
@@ -119,6 +114,10 @@ Vetto AI,Software Engineering,3,0,,0,0,2026-12-16,role
 Vetto AI,Medicine,2,0,,0,0,2026-12-16,role
 Vetto AI,Science & Research,2,0,,0,0,2026-12-16,role
 Vetto AI,Law,1,0,,0,0,2026-12-16,role
+Mindrift,Arts & Design,6,0,,4,70,2026-12-16,role
+Mindrift,Medicine,3,0,,3,14,2026-12-16,role
+Mindrift,Other,3,0,,1,15,2026-12-16,role
+Mindrift,Language & Audio,2,0,,1,70,2026-12-16,role
 Scale AI,Other,3,0,,0,3,2026-12-16,role
 Scale AI,Arts & Design,1,1,,0,0,2026-12-16,role
 Scale AI,Finance,1,0,,0,3,2026-12-16,role
@@ -134,7 +133,7 @@ Cohere,Science & Research,1,0,,1,0,2026-12-16,role
 Elsevier Health,Medicine,5,5,,0,0,2026-12-16,role
 Anthropic,Other,2,0,,0,0,2026-12-16,role
 Anthropic,Finance,1,0,,0,0,2026-12-16,role
-OpenAI,Business & Operations,1,0,,0,0,2026-12-16,role
+OpenAI,Business & Operations,2,0,,1,0,2026-12-16,role
 OpenAI,Software Engineering,1,0,,0,0,2026-12-16,role
 Chime,Other,1,0,,0,0,2026-12-16,role
 G2i,Software Engineering,1,1,,0,0,2026-12-16,role
