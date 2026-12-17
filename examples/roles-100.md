@@ -37,9 +37,7 @@
 | \$80 to \$180/hr | [Legal Expert (Derivatives)](https://trainergigs.com/job-micro1-61a60978-c3f9-4330-a4b3-85b0f1ec8432?src=api) | micro1 | Law | 2026-12-11 |
 | \$80 to \$180/hr | [Legal Expert (Emerging Company & Venture Capital)](https://trainergigs.com/job-micro1-1030bf90-beb5-45ce-b259-7d2b89f9af25?src=api) | micro1 | Law | 2026-12-11 |
 | \$80 to \$180/hr | [Legal Expert (Food and Drug Law)](https://trainergigs.com/job-micro1-1af21ae6-d6e2-48b0-ba6a-733bf084d7c5?src=api) | micro1 | Other | 2026-12-13 |
-| \$80 to \$180/hr | [Legal Expert (Human Rights Law)](https://trainergigs.com/job-micro1-7e5d9c72-cf06-4f90-a38a-5837ef0b7fd5?src=api) | micro1 | Law | 2026-11-18 |
 | \$80 to \$180/hr | [Legal Expert (Legal Ethics)](https://trainergigs.com/job-micro1-1ef1edc3-26fd-4524-8d10-fa40a5a0de87?src=api) | micro1 | Law | 2026-12-11 |
-| \$80 to \$180/hr | [Legal Expert (Legal Operations & Support)](https://trainergigs.com/job-micro1-13b1c084-5c77-4fe6-8464-d76747820140?src=api) | micro1 | Law | 2026-12-11 |
 | \$80 to \$180/hr | [Legal Expert (Local Public Agency)](https://trainergigs.com/job-micro1-ab6eec0b-faa8-434f-94e0-14ae08cc8be5?src=api) | micro1 | Law | 2026-12-11 |
 | \$80 to \$180/hr | [Legal Expert (Military Law)](https://trainergigs.com/job-micro1-1b6f0f0a-aaac-4e48-a96c-b7b2e012decc?src=api) | micro1 | Law | 2026-12-11 |
 | \$80 to \$180/hr | [Legal Expert (Patent Litigation)](https://trainergigs.com/job-micro1-9c08e66a-800a-45e1-9a82-20744fc33a6a?src=api) | micro1 | Other | 2026-12-13 |
@@ -91,7 +89,6 @@
 | \$100 to \$150/hr | [Ophthalmologist](https://trainergigs.com/job-micro1-5810f305-bcc1-4b0a-bc20-875b32653220?src=api) | micro1 | Medicine | 2026-11-29 |
 | \$100 to \$150/hr | [Pediatrician](https://trainergigs.com/job-micro1-0ac5c591-0efd-4bb3-b108-cbab9775cff1?src=api) | micro1 | Medicine | 2026-12-09 |
 | \$100 to \$150/hr | [Radiation Oncologist](https://trainergigs.com/job-micro1-9edded39-4798-484c-9973-1b1a5628cd19?src=api) | micro1 | Medicine | 2026-11-25 |
-| \$80 to \$170/hr | [Veterans Program](https://trainergigs.com/job-micro1-b3a3b6bc-ce14-4231-84c2-94a836311a42?src=api) | micro1 | Other | 2026-11-17 |
 | \$80 to \$170/hr | [군사작전 전문가 - 대한민국 \| Military Operations Expert - Korean speaker](https://trainergigs.com/job-micro1-3e06e204-22e1-4299-baab-5d190c2e97e1?src=api) | micro1 | Other | 2026-12-02 |
 | \$80 to \$170/hr | [군사정보 및 국가안보 정보 전문가 - 대한민국 \| Military & National Security Expert - Korean speaker](https://trainergigs.com/job-micro1-90426ef5-787d-4778-86b8-d8e1c03ba51f?src=api) | micro1 | Other | 2026-12-02 |
 | \$90 to \$155/hr | [Mechanical Design Engineer - Aerospace CNC Parts](https://trainergigs.com/job-micro1-fa161b1d-6445-4a93-8f54-4b0cdd2771ca?src=api) | micro1 | Applied Engineering | 2026-11-24 |
@@ -103,6 +100,7 @@
 | \$80 to \$150/hr | [Attorney, Legal Research and Analysis Expert](https://trainergigs.com/job-micro1-4eaceca8-77fd-4953-bab2-4f046c6f8f47?src=api) | micro1 | Law | 2026-12-07 |
 | \$100 to \$128/hr | [Registered Nurse (US)](https://trainergigs.com/job-micro1-49260d03-8588-4864-b045-2b24b49487e9?src=api) | micro1 | Medicine | 2026-12-15 |
 | \$70 to \$150/hr | [Advanced Sciences PhD Expert - AI Training & Evaluation](https://trainergigs.com/job-rise-data-labs-03a1ccca-de9b-4b1b-a4af-862dd6fc4a73?src=api) | Rise Data Labs | Science & Research | 2026-11-19 |
+| \$110/hr | [LLM and Data Engineers: Interview on AI-Native Development](https://trainergigs.com/job-terac-8a1e22be-d1ec-4ebe-8611-50df520aba13?src=api) | Terac | Software Engineering | 2026-12-16 |
 | \$90 to \$130/hr | [Engineering Education Practitioner - Learning & Assessment Specialist](https://trainergigs.com/job-micro1-53b35cc0-377e-4c11-b23f-289b0cf02a72?src=api) | micro1 | Education | 2026-11-25 |
 | \$100 to \$120/hr | [Hospitalist Physician \| Locum Tenens](https://trainergigs.com/job-micro1-214bb4e7-e5e4-40a6-b1fa-857ca9ecc4cc?src=api) | micro1 | Medicine | 2026-12-08 |
 | \$50 to \$170/hr | [Humanitarian Aid Representative](https://trainergigs.com/job-micro1-9d176b25-4fdc-452e-8a49-febf8383c01a?src=api) | micro1 | Other | 2026-12-02 |
@@ -115,8 +113,6 @@
 | \$80 to \$130/hr | [Arts & Humanities Education Specialist](https://trainergigs.com/job-micro1-9f808efd-d40b-40ba-a93c-dc84316fdfe4?src=api) | micro1 | Education | 2026-12-14 |
 | \$80 to \$130/hr | [English & Literature Education Specialist](https://trainergigs.com/job-micro1-0694bce2-f061-46f5-926c-71cd98618224?src=api) | micro1 | Education | 2026-12-14 |
 | \$80 to \$130/hr | [Foreign Language Education Specialist](https://trainergigs.com/job-micro1-d1dac21b-632e-4403-9383-bee5830ecdac?src=api) | micro1 | Education | 2026-12-14 |
-| \$80 to \$130/hr | [Legal Expert (Estate Planning Law)](https://trainergigs.com/job-micro1-b2bd0e48-9dfe-47e4-9e9d-db26c1667c2f?src=api) | micro1 | Law | 2026-11-18 |
-| \$80 to \$130/hr | [Legal Expert (Property Law)](https://trainergigs.com/job-micro1-2d55bd3f-8c9e-4cac-8a5f-d7d843994c96?src=api) | micro1 | Law | 2026-11-18 |
 | \$80 to \$130/hr | [Natural Sciences Education Specialist](https://trainergigs.com/job-micro1-c4f3a7d0-2f70-489a-b7d8-e4a4bb7afc14?src=api) | micro1 | Education | 2026-12-14 |
 | \$50 to \$150/hr | [Join the Rise Data Labs Expert Talent Network](https://trainergigs.com/job-rise-data-labs-ad83e72c-c2cb-4ea9-beea-2776fd91147a?src=api) | Rise Data Labs | Other | 2026-11-19 |
 | \$50 to \$150/hr | [Radiologist - Medical Imaging AI Evaluation](https://trainergigs.com/job-rise-data-labs-594c4a60-b79c-492b-ad61-bff63333512e?src=api) | Rise Data Labs | Medicine | 2026-11-19 |
@@ -133,6 +129,6 @@
 | \$80 to \$120/hr | [Scientist (Natural Sweetener Discovery)](https://trainergigs.com/job-micro1-131b694b-e7e3-439d-a097-39ed17a4045c?src=api) | micro1 | Science & Research | 2026-11-26 |
 | \$80 to \$120/hr | [Senior Book Editor](https://trainergigs.com/job-micro1-915f8f0e-567a-49c0-aa3a-f2f37f325644?src=api) | micro1 | Other | 2026-12-03 |
 
-Counted on 2026-12-16. Data: [TrainerGigs](https://trainergigs.com/?src=api)
+Counted on 2026-12-17. Data: [TrainerGigs](https://trainergigs.com/?src=api)
 
 A correction, or a role or platform to add: hello@trainergigs.com
