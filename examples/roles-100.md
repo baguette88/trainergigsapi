@@ -28,7 +28,7 @@
 | \$150/hr | [Finance Expert - AI Training & Evaluation \| Global](https://trainergigs.com/job-rise-data-labs-043e7c7d-552e-41fc-8fdf-1968004737fc?src=api) | Rise Data Labs | Finance | 2026-08-19 |
 | \$150/hr | [Finance Expert - AI Training & Evaluation \| US, Canada & Europe](https://trainergigs.com/job-rise-data-labs-e685422b-44ed-4a2a-af8f-4b81bc2521a1?src=api) | Rise Data Labs | Finance | 2026-08-19 |
 | \$100 to \$200/hr | [Aerospace Design Lead - Machined Parts and GD&T](https://trainergigs.com/job-micro1-b197f7bc-5840-405b-955e-84a96d681e4c?src=api) | micro1 | Applied Engineering | 2026-12-11 |
-| \$100 to \$200/hr | [Automotive Design Lead, Machined Parts and GD&T](https://trainergigs.com/job-micro1-b5c8db0a-2baa-44f0-b00b-19d768c5496f?src=api) | micro1 | Applied Engineering | 2026-12-15 |
+| \$100 to \$200/hr | [Senior Mechanical Design Engineer - Automotive, Machined Parts and GD&T](https://trainergigs.com/job-micro1-b5c8db0a-2baa-44f0-b00b-19d768c5496f?src=api) | micro1 | Applied Engineering | 2026-12-15 |
 | \$100 to \$200/hr | [Senior Mechanical Design Engineer - Consumer Electronics](https://trainergigs.com/job-micro1-6636ac1f-eae3-472d-827a-aaf8ac136413?src=api) | micro1 | Applied Engineering | 2026-12-11 |
 | \$100 to \$200/hr | [Senior Mechanical Design Engineer, Robotics Machined Components](https://trainergigs.com/job-micro1-e482f83a-5df2-4982-aefa-d8c6afec173e?src=api) | micro1 | Applied Engineering | 2026-12-11 |
 | \$90 to \$200/hr | [Derivatives Counsel](https://trainergigs.com/job-micro1-7a9a3982-00c0-4dbf-9d7d-14fb9d83b103?src=api) | micro1 | Law | 2026-12-04 |
@@ -93,6 +93,7 @@
 | \$100 to \$150/hr | [Ophthalmologist](https://trainergigs.com/job-micro1-5810f305-bcc1-4b0a-bc20-875b32653220?src=api) | micro1 | Medicine | 2026-11-29 |
 | \$100 to \$150/hr | [Pediatrician](https://trainergigs.com/job-micro1-0ac5c591-0efd-4bb3-b108-cbab9775cff1?src=api) | micro1 | Medicine | 2026-12-09 |
 | \$100 to \$150/hr | [Radiation Oncologist](https://trainergigs.com/job-micro1-9edded39-4798-484c-9973-1b1a5628cd19?src=api) | micro1 | Medicine | 2026-11-25 |
+| \$80 to \$170/hr | [Veterans Program](https://trainergigs.com/job-micro1-b06fa280-dbd8-4239-934b-0fa567df3980?src=api) | micro1 | Generalist | 2026-12-19 |
 | \$80 to \$170/hr | [군사작전 전문가 - 대한민국 \| Military Operations Expert - Korean speaker](https://trainergigs.com/job-micro1-3e06e204-22e1-4299-baab-5d190c2e97e1?src=api) | micro1 | Other | 2026-12-02 |
 | \$80 to \$170/hr | [군사정보 및 국가안보 정보 전문가 - 대한민국 \| Military & National Security Expert - Korean speaker](https://trainergigs.com/job-micro1-90426ef5-787d-4778-86b8-d8e1c03ba51f?src=api) | micro1 | Other | 2026-12-02 |
 | \$90 to \$155/hr | [Mechanical Design Engineer - Aerospace CNC Parts](https://trainergigs.com/job-micro1-fa161b1d-6445-4a93-8f54-4b0cdd2771ca?src=api) | micro1 | Applied Engineering | 2026-11-24 |
@@ -124,6 +125,6 @@
 | \$80 to \$120/hr | [Scientist (Natural Sweetener Discovery)](https://trainergigs.com/job-micro1-131b694b-e7e3-439d-a097-39ed17a4045c?src=api) | micro1 | Science & Research | 2026-11-26 |
 | \$80 to \$120/hr | [Senior Book Editor](https://trainergigs.com/job-micro1-915f8f0e-567a-49c0-aa3a-f2f37f325644?src=api) | micro1 | Other | 2026-12-03 |
 
-Counted on 2026-12-20. Data: [TrainerGigs](https://trainergigs.com/?src=api)
+Counted on 2026-12-21. Data: [TrainerGigs](https://trainergigs.com/?src=api)
 
 A correction, or a role or platform to add: hello@trainergigs.com
