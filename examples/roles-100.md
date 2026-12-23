@@ -8,7 +8,6 @@
 | \$240 to \$280/hr | [Software Engineer](https://trainergigs.com/job-micro1-900aaacc-103e-4774-98c8-a359124611d8?src=api) | micro1 | Software Engineering | 2026-12-02 |
 | \$100 to \$400/hr | [Research Scientist - Computer Science & Computational Physics](https://trainergigs.com/job-micro1-19dd49c8-27c4-4fd7-a171-6f7626c17de1?src=api) | micro1 | Science & Research | 2026-11-25 |
 | \$150 to \$300/hr | [Data Science Specialist](https://trainergigs.com/job-micro1-e159f047-4fe1-4298-bac0-5c9da1a9c755?src=api) | micro1 | Data Analysis | 2026-12-02 |
-| \$200/hr | [Board-Certified Dermatologists: Clinical Case Review for AI Evaluation](https://trainergigs.com/job-terac-d1a0a30f-1ae6-4c7d-8702-5666c2e96183?src=api) | Terac | Medicine | 2026-12-04 |
 | \$150 to \$250/hr | [Federal Civil Litigation Attorney](https://trainergigs.com/job-micro1-0e96e70f-4be0-4ee3-8ee5-21d028e2d8bc?src=api) | micro1 | Law | 2026-12-04 |
 | \$100 to \$300/hr | [Go-to-Market Specialist (GTM)](https://trainergigs.com/job-micro1-47cdb696-2c83-4580-9e97-b9f21b6b7a8c?src=api) | micro1 | Business & Operations | 2026-12-11 |
 | \$100 to \$300/hr | [Sales Specialist](https://trainergigs.com/job-micro1-e367f4bf-33f8-40ef-8674-223e8584ba20?src=api) | micro1 | Business & Operations | 2026-12-11 |
@@ -17,14 +16,13 @@
 | \$120 to \$250/hr | [Spectrum Auction Strategist (Auction Expert)](https://trainergigs.com/job-micro1-2e4e5490-4b29-4033-af81-742f034c6509?src=api) | micro1 | Other | 2026-12-10 |
 | Up to \$180/hr | [Commercial Contracts Attorney (US): AI Evaluation Expert](https://trainergigs.com/job-mindrift-05869e4dae?src=api) | Mindrift | Law | 2026-12-21 |
 | \$160 to \$200/hr | [Clinician (Oncology / Hematology)](https://trainergigs.com/job-micro1-ac026e57-ebd1-4787-8933-864b6b966d57?src=api) | micro1 | Medicine | 2026-12-05 |
+| \$80 to \$250/hr | [Advanced Defense SME](https://trainergigs.com/job-micro1-553862b4-a7dd-4085-9ac6-4f670a16d6ec?src=api) | micro1 | Other | 2026-12-14 |
 | \$80 to \$250/hr | [Aircraft and Naval Platform SME](https://trainergigs.com/job-micro1-06a50705-f4e9-4e6f-9ac6-7d5dddac74f4?src=api) | micro1 | Other | 2026-12-11 |
 | \$80 to \$250/hr | [Firearms and Ammunition Specialist](https://trainergigs.com/job-micro1-db51ec5c-7c9c-4cff-9d49-b17f1cf111ec?src=api) | micro1 | Other | 2026-12-11 |
 | \$80 to \$250/hr | [Munitions and Ordnance SME](https://trainergigs.com/job-micro1-3879b4ed-ac91-4328-8065-3f1cf47c0ab7?src=api) | micro1 | Other | 2026-12-15 |
-| \$80 to \$250/hr | [Rocket and Advanced Defense SME](https://trainergigs.com/job-micro1-553862b4-a7dd-4085-9ac6-4f670a16d6ec?src=api) | micro1 | Other | 2026-12-14 |
 | \$80 to \$250/hr | [Sensors, Electronics, and Communications SME](https://trainergigs.com/job-micro1-2b318f58-1f19-413f-b0b4-a2c340644c5e?src=api) | micro1 | Other | 2026-12-14 |
 | \$80 to \$250/hr | [UAS and Robotics SME](https://trainergigs.com/job-micro1-9318f7f5-c848-42f6-b0bf-6f9f0a7feb37?src=api) | micro1 | Robotics | 2026-12-14 |
 | \$120 to \$200/hr | [Auction Expert (MSc. or PhD)](https://trainergigs.com/job-micro1-d3092f6f-1317-46eb-84b4-f7e0d223ed0f?src=api) | micro1 | Finance | 2026-12-11 |
-| \$100 to \$200/hr | [Senior Software Engineer, AI Training](https://trainergigs.com/job-g2i-7c54f48a-bd33-491a-8130-f1c9b1dfccb1?src=api) | G2i | Software Engineering | 2026-11-22 |
 | \$150/hr | [Accounting & QuickBooks Expert \| Global](https://trainergigs.com/job-rise-data-labs-5a0e0353-21f2-4010-bb31-79a76983c50f?src=api) | Rise Data Labs | Finance | 2026-09-10 |
 | \$150/hr | [Finance Expert - AI Training & Evaluation \| Global](https://trainergigs.com/job-rise-data-labs-043e7c7d-552e-41fc-8fdf-1968004737fc?src=api) | Rise Data Labs | Finance | 2026-08-19 |
 | \$150/hr | [Finance Expert - AI Training & Evaluation \| US, Canada & Europe](https://trainergigs.com/job-rise-data-labs-e685422b-44ed-4a2a-af8f-4b81bc2521a1?src=api) | Rise Data Labs | Finance | 2026-08-19 |
@@ -65,7 +63,6 @@
 | \$90 to \$170/hr | [Military Operations Expert - Ukrainian Speaking](https://trainergigs.com/job-micro1-de5a5600-34ed-4d8b-bb23-730ae39b2a6c?src=api) | micro1 | Other | 2026-12-21 |
 | \$90 to \$170/hr | [Military Training and Readiness Advisor](https://trainergigs.com/job-micro1-24bc7951-0a19-436c-b816-d09cc7378202?src=api) | micro1 | Other | 2026-12-02 |
 | \$90 to \$170/hr | [National Security Analysis Expert](https://trainergigs.com/job-micro1-9cf8e9e5-93f8-4ac6-a2f3-c807fd0601ea?src=api) | micro1 | Other | 2026-12-02 |
-| \$120 to \$140/hr | [Psychiatrist](https://trainergigs.com/job-micro1-ba5bbe54-fe56-43e7-adc6-915f2886c887?src=api) | micro1 | Medicine | 2026-11-23 |
 | \$100 to \$150/hr | [Cardiologist](https://trainergigs.com/job-micro1-41239985-e4a4-4e17-878f-a87744c8c744?src=api) | micro1 | Medicine | 2026-12-09 |
 | \$100 to \$150/hr | [Dermatologist](https://trainergigs.com/job-micro1-226c173d-5c47-48ae-9fe2-5c5d65261f95?src=api) | micro1 | Medicine | 2026-11-29 |
 | \$100 to \$150/hr | [Endocrinologist](https://trainergigs.com/job-micro1-63c33e4c-7dac-4da6-a3a8-91e0e09ea5ab?src=api) | micro1 | Medicine | 2026-11-29 |
@@ -103,6 +100,7 @@
 | \$90 to \$155/hr | [Mechanical Design Engineer - Robotics CNC Parts (Remote)](https://trainergigs.com/job-micro1-b7a0623b-f333-4183-a744-9879576aa933?src=api) | micro1 | Applied Engineering | 2026-11-25 |
 | \$90 to \$155/hr | [Mechanical Design Engineer - Semiconductor & Vacuum Hardware](https://trainergigs.com/job-micro1-02be2f29-8914-413c-ac06-201f1b5b8909?src=api) | micro1 | Applied Engineering | 2026-11-25 |
 | \$70 to \$170/hr | [Geopolitical Risk Advisor](https://trainergigs.com/job-micro1-05b4eaa2-159e-48da-92d4-16a08852ee26?src=api) | micro1 | Other | 2026-12-02 |
+| \$90 to \$150/hr | [Venture Capital Attorney](https://trainergigs.com/job-micro1-ef0ad974-0587-4f7e-95b4-c3665c59fb02?src=api) | micro1 | Law | 2026-12-22 |
 | \$115/hr | [Legal Professionals: Task Writing for AI Training](https://trainergigs.com/job-terac-8d9929fc-9077-4d69-a2e2-e3612c06b4cd?src=api) | Terac | Law | 2026-12-01 |
 | \$80 to \$150/hr | [Attorney, Legal Research and Analysis Expert](https://trainergigs.com/job-micro1-4eaceca8-77fd-4953-bab2-4f046c6f8f47?src=api) | micro1 | Law | 2026-12-07 |
 | \$100 to \$128/hr | [Registered Nurse (US)](https://trainergigs.com/job-micro1-49260d03-8588-4864-b045-2b24b49487e9?src=api) | micro1 | Medicine | 2026-12-15 |
@@ -117,6 +115,7 @@
 | \$80 to \$130/hr | [English & Literature Education Specialist](https://trainergigs.com/job-micro1-0694bce2-f061-46f5-926c-71cd98618224?src=api) | micro1 | Education | 2026-12-14 |
 | \$80 to \$130/hr | [Foreign Language Education Specialist](https://trainergigs.com/job-micro1-d1dac21b-632e-4403-9383-bee5830ecdac?src=api) | micro1 | Education | 2026-12-14 |
 | \$80 to \$130/hr | [Natural Sciences Education Specialist](https://trainergigs.com/job-micro1-c4f3a7d0-2f70-489a-b7d8-e4a4bb7afc14?src=api) | micro1 | Education | 2026-12-14 |
+| Up to \$100/hr | [AI Evaluation Expert: Strategy & Management Consulting](https://trainergigs.com/job-mindrift-056763c023?src=api) | Mindrift | Business & Operations | 2026-12-22 |
 | \$100/hr | [Compliance Experts: AI Training Tasks](https://trainergigs.com/job-terac-b4d5fdae-6d5b-44fc-8122-c5027df7fae7?src=api) | Terac | Finance | 2026-11-30 |
 | \$100/hr | [SMB Hiring Managers: Evaluating AI Agents for Junior Roles](https://trainergigs.com/job-terac-ee72dafc-2a6c-44be-a29d-0372d89d6e2d?src=api) | Terac | Other | 2026-12-12 |
 | \$80 to \$120/hr | [CAM Programmer (Autodesk Fusion)](https://trainergigs.com/job-micro1-9e71c046-bf91-4a80-a3a5-084703ed068b?src=api) | micro1 | Other | 2026-11-30 |
@@ -126,6 +125,6 @@
 | \$80 to \$120/hr | [Scientist (Natural Sweetener Discovery)](https://trainergigs.com/job-micro1-131b694b-e7e3-439d-a097-39ed17a4045c?src=api) | micro1 | Science & Research | 2026-11-26 |
 | \$80 to \$120/hr | [Senior Book Editor](https://trainergigs.com/job-micro1-915f8f0e-567a-49c0-aa3a-f2f37f325644?src=api) | micro1 | Other | 2026-12-03 |
 
-Counted on 2026-12-22. Data: [TrainerGigs](https://trainergigs.com/?src=api)
+Counted on 2026-12-23. Data: [TrainerGigs](https://trainergigs.com/?src=api)
 
 A correction, or a role or platform to add: hello@trainergigs.com
