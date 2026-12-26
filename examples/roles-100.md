@@ -114,9 +114,8 @@
 | \$80 to \$120/hr | [Orthopedic Surgery](https://trainergigs.com/job-micro1-e7179846-9c79-4c72-bdbd-3c81d0a5e690?src=api) | micro1 | Medicine | 2026-12-04 |
 | \$80 to \$120/hr | [Physician Expert Panel](https://trainergigs.com/job-micro1-704e63bd-803a-4de2-89ae-2c0d53becb19?src=api) | micro1 | Medicine | 2026-11-29 |
 | \$80 to \$120/hr | [Rheumatologist](https://trainergigs.com/job-micro1-d32b756d-1ee0-48e1-b49d-700ffd50844d?src=api) | micro1 | Medicine | 2026-12-04 |
-| \$80 to \$120/hr | [Scientist (Natural Sweetener Discovery)](https://trainergigs.com/job-micro1-131b694b-e7e3-439d-a097-39ed17a4045c?src=api) | micro1 | Science & Research | 2026-11-26 |
 | \$80 to \$120/hr | [Senior Book Editor](https://trainergigs.com/job-micro1-915f8f0e-567a-49c0-aa3a-f2f37f325644?src=api) | micro1 | Other | 2026-12-03 |
 
-Counted on 2026-12-25. Data: [TrainerGigs](https://trainergigs.com/?src=api)
+Counted on 2026-12-26. Data: [TrainerGigs](https://trainergigs.com/?src=api)
 
 A correction, or a role or platform to add: hello@trainergigs.com
