@@ -116,6 +116,6 @@
 | \$80 to \$120/hr | [Rheumatologist](https://trainergigs.com/job-micro1-d32b756d-1ee0-48e1-b49d-700ffd50844d?src=api) | micro1 | Medicine | 2026-12-04 |
 | \$80 to \$120/hr | [Senior Book Editor](https://trainergigs.com/job-micro1-915f8f0e-567a-49c0-aa3a-f2f37f325644?src=api) | micro1 | Other | 2026-12-03 |
 
-Counted on 2026-12-26. Data: [TrainerGigs](https://trainergigs.com/?src=api)
+Counted on 2026-12-27. Data: [TrainerGigs](https://trainergigs.com/?src=api)
 
 A correction, or a role or platform to add: hello@trainergigs.com
