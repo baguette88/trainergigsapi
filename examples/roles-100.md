@@ -52,7 +52,7 @@
 | \$90 to \$170/hr | [Military Operations Expert - Ukrainian Speaking](https://trainergigs.com/job-micro1-de5a5600-34ed-4d8b-bb23-730ae39b2a6c?src=api) | micro1 | Other | 2026-12-21 |
 | \$90 to \$170/hr | [Military Training and Readiness Advisor](https://trainergigs.com/job-micro1-24bc7951-0a19-436c-b816-d09cc7378202?src=api) | micro1 | Other | 2026-12-02 |
 | \$90 to \$170/hr | [National Security Analysis Expert](https://trainergigs.com/job-micro1-9cf8e9e5-93f8-4ac6-a2f3-c807fd0601ea?src=api) | micro1 | Other | 2026-12-02 |
-| \$100 to \$150/hr | [Cardiologist](https://trainergigs.com/job-micro1-41239985-e4a4-4e17-878f-a87744c8c744?src=api) | micro1 | Medicine | 2026-12-09 |
+| \$100 to \$150/hr, paid per task | [Cardiologist](https://trainergigs.com/job-micro1-41239985-e4a4-4e17-878f-a87744c8c744?src=api) | micro1 | Medicine | 2026-12-09 |
 | \$100 to \$150/hr | [General Surgeon](https://trainergigs.com/job-micro1-b31e4d98-1102-466e-af00-6b8250b01e94?src=api) | micro1 | Medicine | 2026-12-02 |
 | \$80 to \$170/hr | [Military Intelligence Expert - EU Related Matters](https://trainergigs.com/job-micro1-54b6ee94-f3ba-4962-af3f-5ce826060f4f?src=api) | micro1 | Other | 2026-12-02 |
 | \$80 to \$170/hr | [Military Intelligence Expert - German Speaking](https://trainergigs.com/job-micro1-52eadfe4-f9a1-48d2-86ce-bdf64f0a7084?src=api) | micro1 | Other | 2026-12-09 |
@@ -75,7 +75,6 @@
 | \$80 to \$170/hr | [National Security Operations & Collection Expert](https://trainergigs.com/job-micro1-c926ce49-d57a-4796-9359-ee81df87462a?src=api) | micro1 | Other | 2026-12-02 |
 | \$80 to \$170/hr | [National Security Technology Expert](https://trainergigs.com/job-micro1-9d2e4379-301c-4a12-a400-9da9f99ad293?src=api) | micro1 | Other | 2026-12-02 |
 | \$100 to \$150/hr, paid per task | [Neurologist](https://trainergigs.com/job-micro1-1ced5129-9994-4722-bfb7-44752ea7106e?src=api) | micro1 | Medicine | 2026-12-09 |
-| \$50 to \$200/hr | [Offensive Security SME](https://trainergigs.com/job-micro1-5bb2dc4b-a2c8-470c-95e2-662884daea6b?src=api) | micro1 | Cybersecurity | 2026-12-29 |
 | \$100 to \$150/hr | [Pediatrician](https://trainergigs.com/job-micro1-0ac5c591-0efd-4bb3-b108-cbab9775cff1?src=api) | micro1 | Medicine | 2026-12-09 |
 | \$80 to \$170/hr | [군사작전 전문가 - 대한민국 \| Military Operations Expert - Korean speaker](https://trainergigs.com/job-micro1-3e06e204-22e1-4299-baab-5d190c2e97e1?src=api) | micro1 | Other | 2026-12-02 |
 | \$80 to \$170/hr | [군사정보 및 국가안보 정보 전문가 - 대한민국 \| Military & National Security Expert - Korean speaker](https://trainergigs.com/job-micro1-90426ef5-787d-4778-86b8-d8e1c03ba51f?src=api) | micro1 | Other | 2026-12-02 |
@@ -83,12 +82,11 @@
 | \$90 to \$150/hr | [Venture Capital Attorney](https://trainergigs.com/job-micro1-ef0ad974-0587-4f7e-95b4-c3665c59fb02?src=api) | micro1 | Law | 2026-12-22 |
 | \$115/hr | [Legal Professionals: Task Writing for AI Training](https://trainergigs.com/job-terac-8d9929fc-9077-4d69-a2e2-e3612c06b4cd?src=api) | Terac | Law | 2026-12-01 |
 | \$80 to \$150/hr | [Attorney, Legal Research and Analysis Expert](https://trainergigs.com/job-micro1-4eaceca8-77fd-4953-bab2-4f046c6f8f47?src=api) | micro1 | Law | 2026-12-07 |
+| \$80 to \$150/hr | [Senior U.S. Lawyer](https://trainergigs.com/job-micro1-9ca50ecf-c07e-4634-bc24-871df24907c3?src=api) | micro1 | Law | 2026-12-30 |
 | \$100 to \$120/hr | [Specialist Physicians - Clinical AI Evaluation \| U.S. Remote](https://trainergigs.com/job-volga-partners-697341d74d?src=api) | Volga Partners | Medicine | 2026-12-17 |
 | \$100 to \$120/hr | [Hospitalist Physician \| Locum Tenens](https://trainergigs.com/job-micro1-214bb4e7-e5e4-40a6-b1fa-857ca9ecc4cc?src=api) | micro1 | Medicine | 2026-12-08 |
 | \$50 to \$170/hr | [Humanitarian Aid Representative](https://trainergigs.com/job-micro1-9d176b25-4fdc-452e-8a49-febf8383c01a?src=api) | micro1 | Other | 2026-12-02 |
 | \$90 to \$130/hr | [Lawyer](https://trainergigs.com/job-micro1-ef8f456c-dbba-4194-8568-20f4347ad7c3?src=api) | micro1 | Law | 2026-12-04 |
-| \$90 to \$130/hr | [Legal Counsel](https://trainergigs.com/job-micro1-7d28a472-ad90-4ab3-aa2d-d881a35ffcbe?src=api) | micro1 | Law | 2026-12-01 |
-| \$90 to \$130/hr | [M&A Attorney](https://trainergigs.com/job-micro1-264af779-6d86-4f48-9674-676a922a309b?src=api) | micro1 | Law | 2026-12-01 |
 | \$80 to \$130/hr | [Arts & Humanities Education Specialist](https://trainergigs.com/job-micro1-9f808efd-d40b-40ba-a93c-dc84316fdfe4?src=api) | micro1 | Education | 2026-12-14 |
 | \$80 to \$130/hr | [English & Literature Education Specialist](https://trainergigs.com/job-micro1-0694bce2-f061-46f5-926c-71cd98618224?src=api) | micro1 | Education | 2026-12-14 |
 | \$80 to \$130/hr | [Foreign Language Education Specialist](https://trainergigs.com/job-micro1-d1dac21b-632e-4403-9383-bee5830ecdac?src=api) | micro1 | Education | 2026-12-14 |
@@ -96,15 +94,13 @@
 | Up to \$100/hr | [Commercial Contracts Attorney (US): AI Evaluation Expert](https://trainergigs.com/job-mindrift-03730c0e45?src=api) | Mindrift | Law | 2026-12-27 |
 | Up to \$100/hr | [Commercial Contracts Attorney (US): Freelance AI Project](https://trainergigs.com/job-mindrift-8595f695d3?src=api) | Mindrift | Law | 2026-12-23 |
 | Up to \$100/hr | [US Commercial Contracts Attorney for AI Projects](https://trainergigs.com/job-mindrift-03c54c1443?src=api) | Mindrift | Law | 2026-12-27 |
-| \$100/hr | [Compliance Experts: AI Training Tasks](https://trainergigs.com/job-terac-b4d5fdae-6d5b-44fc-8122-c5027df7fae7?src=api) | Terac | Finance | 2026-11-30 |
+| \$100/hr | [Affiliate Marketing Specialists: Contract Role for Division Build-Out](https://trainergigs.com/job-terac-f573c31c-9104-4806-b19d-b895aa463db7?src=api) | Terac | Business & Operations | 2026-12-30 |
 | \$100/hr | [SMB Hiring Managers: Evaluating AI Agents for Junior Roles](https://trainergigs.com/job-terac-ee72dafc-2a6c-44be-a29d-0372d89d6e2d?src=api) | Terac | Other | 2026-12-12 |
-| \$80 to \$120/hr | [CAM Programmer (Autodesk Fusion)](https://trainergigs.com/job-micro1-9e71c046-bf91-4a80-a3a5-084703ed068b?src=api) | micro1 | Other | 2026-11-30 |
 | \$90 to \$110/hr | [General Counsel](https://trainergigs.com/job-micro1-ffd98004-ff80-4c36-9cf5-0b225fb46f2b?src=api) | micro1 | Law | 2026-12-28 |
-| \$90 to \$110/hr | [Investment Funds Attorney](https://trainergigs.com/job-micro1-cdedef83-de80-4201-a659-7a88496f1212?src=api) | micro1 | Law | 2026-12-01 |
 | \$80 to \$120/hr | [Orthopedic Surgery](https://trainergigs.com/job-micro1-e7179846-9c79-4c72-bdbd-3c81d0a5e690?src=api) | micro1 | Medicine | 2026-12-04 |
 | \$80 to \$120/hr, paid per task | [Rheumatologist](https://trainergigs.com/job-micro1-d32b756d-1ee0-48e1-b49d-700ffd50844d?src=api) | micro1 | Medicine | 2026-12-04 |
 | \$80 to \$120/hr | [Senior Book Editor](https://trainergigs.com/job-micro1-915f8f0e-567a-49c0-aa3a-f2f37f325644?src=api) | micro1 | Other | 2026-12-03 |
 
-Counted on 2026-12-30. Data: [TrainerGigs](https://trainergigs.com/?src=api)
+Counted on 2026-12-31. Data: [TrainerGigs](https://trainergigs.com/?src=api)
 
 A correction, or a role or platform to add: hello@trainergigs.com
